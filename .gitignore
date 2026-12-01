@@ -19,3 +19,6 @@ report/maintained/
 # figures and Monte Carlo diagnosands rather than numbers a reader would quote. The
 # line is kept so the absence reads as a decision rather than an oversight.
 remaster/
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/blair_coppock_humphreys_2023_report.pdf
